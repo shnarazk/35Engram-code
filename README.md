@@ -1,6 +1,13 @@
 # 35Engram-code
 A modified key layout based on Engram for programming on 3x5 (40%) split keyboards.
 
+## Implementations
+
+- [Ferris/Bling ZMK](https://github.com/shnarazk/zmk-config)
+- [Totem ZMK](https://github.com/shnarazk/zmk-totem-config)
+- [Ferris/Sweep QMK](https://github.com/shnarazk/35Engram-code/blob/main/ferris-sweep-35engram-code.json)
+- [Corne 3x5 QMK](https://github.com/shnarazk/35Engram-code/blob/main/crkbd-rev1-35engram-code.json)
+
 # Why a new layout?
 
 Assume we use 3x5 (40%) split keyboards.
