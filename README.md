@@ -53,11 +53,11 @@ By copying the heat from it, I got the following image. It looks nice.
 
 Since I am a programmer, I placed more important keys in the vacant places:
 - We need `_`. It is a word-constructing letter, belonging to the same category as the alphabet letters, since it builds identifiers such as `max_value`.
-- We need `BACKSPACE`. Humans make mistakes.
 - We need `TAB`. We can't imagine programming in the 21st century without TAB for code completion.
+- We need `ENTER` (I can't make a room for it at thumb clusters).
 - There is one more room. How about `-`? It is used in identifiers in some programming languages (e.g., kebab-case), and it starts command-line options.
 
-So here's `35Engram-code`.
+So here's `35Engram-code` (version 1.1).
 
 ![](figures/layout-35Engram-code.svg)
 
